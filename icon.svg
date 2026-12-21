@@ -1,1 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="110" fill="#0b1220"/><g transform="translate(56 70) scale(4)"><path d="M30,12 L40,8 Q50,15 60,8 L70,12 L93,27 L84,43 L74,38 L74,93 L26,93 L26,38 L16,43 L7,27 Z" fill="#f5c518"/><path d="M41,8 L46,8 L46,93 L41,93Z M54,8 L59,8 L59,93 L54,93Z M30,12 L35,10 L35,93 L30,93Z M65,10 L70,12 L70,93 L65,93Z" fill="#0b1220" opacity=".9"/><path d="M40,8 Q50,15 60,8 L57.5,6.6 Q50,11.6 42.5,6.6 Z" fill="#0b1220"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<rect width="512" height="512" rx="112" fill="#000"/>
+<path d="M256 46 L428 104 L428 250 C428 352 356 424 256 470 C156 424 84 352 84 250 L84 104 Z" fill="none" stroke="#fff" stroke-width="18" stroke-linejoin="round"/>
+<path d="M256 76 L402 125 L402 250 C402 336 342 398 256 440 C170 398 110 336 110 250 L110 125 Z" fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round" opacity=".55"/>
+<defs><clipPath id="ball"><circle cx="256" cy="262" r="92"/></clipPath>
+<marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#fff"/></marker></defs>
+<path d="M128,252 A130 130 0 0 1 296,138" fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round" marker-end="url(#ah)"/>
+<path d="M384,272 A130 130 0 0 1 216,386" fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round" marker-end="url(#ah)"/>
+<circle cx="256" cy="262" r="92" fill="#fff"/>
+<g clip-path="url(#ball)"><polygon points="256.0,231.0 285.5,252.4 274.2,287.1 237.8,287.1 226.5,252.4" fill="#000"/><polygon points="270.1,158.6 278.8,185.4 256.0,202.0 233.2,185.4 241.9,158.6" fill="#000"/><line x1="256.0" y1="231.0" x2="256.0" y2="200.0" stroke="#000" stroke-width="5"/><polygon points="358.7,243.5 335.9,260.0 313.1,243.5 321.8,216.6 350.0,216.6" fill="#000"/><line x1="285.5" y1="252.4" x2="315.0" y2="242.8" stroke="#000" stroke-width="5"/><polygon points="305.4,354.0 282.5,337.4 291.3,310.5 319.5,310.5 328.2,337.4" fill="#000"/><line x1="274.2" y1="287.1" x2="292.4" y2="312.2" stroke="#000" stroke-width="5"/><polygon points="183.8,337.4 192.5,310.5 220.7,310.5 229.5,337.4 206.6,354.0" fill="#000"/><line x1="237.8" y1="287.1" x2="219.6" y2="312.2" stroke="#000" stroke-width="5"/><polygon points="162.0,216.6 190.2,216.6 198.9,243.5 176.1,260.0 153.3,243.5" fill="#000"/><line x1="226.5" y1="252.4" x2="197.0" y2="242.8" stroke="#000" stroke-width="5"/></g>
+</svg>

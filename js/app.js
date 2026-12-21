@@ -13,7 +13,7 @@
   };
 
   const state = {
-    mode: null, formation: '4-3-3', rules: { noRepeat: true, respins: true, autoPick: false },
+    mode: null, formation: '4-3-3', rules: { noRepeat: true, respins: true, autoPick: false }, budget: null, spent: 0,
     slots: [], pool: [], current: null, respins: 2, selected: null, spinning: false, usedNames: new Set()
   };
 
@@ -21,6 +21,17 @@
   try { store = JSON.parse(localStorage.getItem('sat-store') || '{}'); } catch (e) { store = {}; }
   const save = () => { try { localStorage.setItem('sat-store', JSON.stringify(store)); } catch (e) { } };
   if (store.formation && FORMATIONS[store.formation]) state.formation = store.formation;
+  if (store.budget !== undefined) state.budget = store.budget;
+  const fmt = v => SAT.formatValue(v);
+  const BUDGETS = [null, 100, 250, 500, 1000];
+  function modeMin() { let m = Infinity; SAT.modes[state.mode].teams.forEach(t => t.players.forEach(p => { if (p.value < m) m = p.value; })); return m; }
+  function left() { return state.budget == null ? Infinity : state.budget - state.spent; }
+  function maxSpend() {
+    if (state.budget == null) return Infinity;
+    const remainingAfter = state.slots.filter(s => !s.player).length - 1;
+    return left() - Math.max(0, remainingAfter) * modeMin();
+  }
+  const affordable = p => p.value <= maxSpend() + 1e-9;
 
   function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove('show'), 1900); }
   function show(id) { document.querySelectorAll('.screen').forEach(s => s.classList.toggle('active', s.id === id)); window.scrollTo(0, 0); }
@@ -29,7 +40,6 @@
 
   // ---------- HOME ----------
   function buildHome() {
-    $('#logoShirt').innerHTML = Shirt.svg({ p: 'stripes', a: '#f5c518', b: '#0b1220', n: 7, s: '#0b1220', c: '#f5c518' }, 74);
     const grid = $('#modeGrid'); grid.innerHTML = '';
     SAT.order.forEach(key => {
       const m = SAT.modes[key];
@@ -47,6 +57,19 @@
       b.onclick = () => { state.formation = f; store.formation = f; save(); fr.querySelectorAll('.chip').forEach(c => c.classList.toggle('on', c === b)); };
       fr.appendChild(b);
     });
+    const br = $('#budgetRow'); br.innerHTML = '';
+    const opts = BUDGETS.slice(); if (state.budget != null && !opts.includes(state.budget)) opts.push(state.budget);
+    opts.forEach(v => {
+      const b = el('button', 'chip' + (state.budget === v ? ' on' : ''), v == null ? 'Off' : (v >= 1000 ? '€' + v / 1000 + 'bn' : '€' + v + 'm'));
+      b.onclick = () => { state.budget = v; store.budget = v; save(); buildHome(); };
+      br.appendChild(b);
+    });
+    const cb = el('button', 'chip', 'Custom…');
+    cb.onclick = () => {
+      const r = prompt('Budget in € millions (e.g. 350)', state.budget || 300);
+      const v = parseFloat(r); if (!isNaN(v) && v > 0) { state.budget = Math.round(v * 10) / 10; store.budget = state.budget; save(); buildHome(); }
+    };
+    br.appendChild(cb);
     document.querySelectorAll('#rulesRow .chip').forEach(b => {
       const r = b.dataset.rule; b.classList.toggle('on', state.rules[r]);
       b.onclick = () => { state.rules[r] = !state.rules[r]; b.classList.toggle('on', state.rules[r]); };
@@ -60,7 +83,7 @@
     state.slots = FORMATIONS[state.formation].map(([pos, x, y], i) => ({ i, pos, x, y, player: null }));
     state.pool = m.teams.slice();
     state.current = null; state.selected = null; state.usedNames = new Set();
-    state.respins = state.rules.respins ? 2 : 0;
+    state.respins = state.rules.respins ? 2 : 0; state.spent = 0;
     $('#modeTitle').textContent = m.title;
     buildReel(null);
     renderSlots(); updateHud();
@@ -118,6 +141,8 @@
     $('#teamOvr').textContent = st.ovr == null ? '–' : st.ovr;
     $('#teamChem').textContent = st.chem == null ? '–' : st.chem;
     $('#respinLeft').textContent = state.respins;
+    $('#budgetHud').style.display = state.budget == null ? 'none' : '';
+    if (state.budget != null) $('#budgetLeft').textContent = fmt(Math.max(0, left()));
     $('#respinBtn').disabled = !(state.current && state.respins > 0 && !state.spinning);
   }
 
@@ -148,14 +173,14 @@
 
   function availableTeams() {
     // teams that still have at least one unused player
-    return state.pool.filter(t => t.players.some(p => !state.usedNames.has(normName(p.name))));
+    return state.pool.filter(t => t.players.some(p => !state.usedNames.has(normName(p.name)) && affordable(p)));
   }
 
   function spin(isRespin) {
     if (state.spinning) return;
     if (state.slots.every(s => s.player)) return;
     const pool = availableTeams();
-    if (!pool.length) { toast('No clubs left!'); return; }
+    if (!pool.length) { toast(state.budget != null ? 'No club has a player you can afford!' : 'No clubs left!'); return; }
     let choices = pool;
     if (isRespin && state.current && pool.length > 1) choices = pool.filter(t => t !== state.current);
     const target = choices[Math.floor(Math.random() * choices.length)];
@@ -207,18 +232,20 @@
       const g = GROUP(p);
       if (g !== lastG && filterMode === 'all') { list.appendChild(el('div', 'sq-group', { GK: 'Goalkeepers', DEF: 'Defenders', MID: 'Midfielders', ATT: 'Attackers' }[g])); lastG = g; }
       const used = state.usedNames.has(normName(p.name));
+      const cant = !used && !affordable(p);
       const bf = bestFit(p);
-      const row = el('div', 'sq-row' + (used ? ' used' : ''));
+      const row = el('div', 'sq-row' + (used || cant ? ' used' : ''));
       row.innerHTML = `<span class="pos-badge pos-${g}">${p.pos}</span>
-        <span class="sq-name">${p.name}${used ? ' <em>· in your XI</em>' : ''}</span>
+        <span class="sq-name">${p.name}${used ? ' <em>· in your XI</em>' : ''}<small class="sq-val${cant ? ' cant' : ''}">${fmt(p.value)}${cant ? ' · too expensive' : ''}</small></span>
         <span class="sq-fit fit-${bf ? bf.f.fit : 'bad'}">${bf ? bf.s.pos + ' ' + bf.e : ''}</span>
         <span class="sq-ovr ${ovrClass(p.ovr)}">${p.ovr}</span>
         <button class="sq-info" aria-label="Player card">i</button>`;
       row.querySelector('.sq-info').onclick = e => { e.stopPropagation(); openCard(Object.assign({ kit: t.kit, season: t.season }, p)); };
-      if (!used) row.onclick = () => selectPlayer(p);
+      if (!used && !cant) row.onclick = () => selectPlayer(p);
       list.appendChild(row);
     });
     if (!players.length) list.appendChild(el('div', 'sq-empty', 'No players match this filter.'));
+    if (state.budget != null) $('#sheetSub').textContent += ' · ' + fmt(Math.max(0, left())) + ' left';
   }
 
   $('#randomPickBtn') && ($('#randomPickBtn').onclick = () => autoPick());
@@ -247,7 +274,7 @@
 
   function placeSelected(slot) {
     const p = state.selected; if (!p || slot.player) return;
-    slot.player = p; state.usedNames.add(normName(p.name));
+    slot.player = p; state.usedNames.add(normName(p.name)); if (state.budget != null) state.spent += p.value;
     if (state.rules.noRepeat) state.pool = state.pool.filter(t => t !== state.current);
     state.selected = null; state.current = null; hidePlaceBar();
     renderSlots(); updateHud();
@@ -259,8 +286,8 @@
 
   function autoPick() {
     const t = state.current; if (!t) return;
-    const free = t.players.filter(p => !state.usedNames.has(normName(p.name)));
-    if (!free.length) { toast('Everyone from this club is already in your XI'); return; }
+    const free = t.players.filter(p => !state.usedNames.has(normName(p.name)) && affordable(p));
+    if (!free.length) { toast(state.budget != null ? 'Nobody here fits your budget — spin again' : 'Everyone from this club is already in your XI'); state.current = null; $('#spinBtn').disabled = false; return; }
     // prefer players who fit one of the open slots, then same-line players, then anyone
     const tiers = [['exact', 'good'], ['ok'], null];
     let options = free;
@@ -289,6 +316,7 @@
       </div>
       <div class="card-name">${p.name}</div>
       <div class="card-club">${p.club || p.team}${p.season ? ' · ' + p.season : ''}</div>
+      <div class="card-val">Market value ${fmt(p.value)}${p.season ? ' (start of season)' : ''}</div>
       ${eff != null && eff !== p.ovr ? `<div class="card-eff">Playing ${slotPos}: <b>${eff}</b></div>` : ''}
       <div class="attrs">${bars}</div>`;
     $('#playerModal').classList.add('open');
@@ -301,6 +329,8 @@
   function grade(o) { return o >= 89 ? 'S' : o >= 85 ? 'A' : o >= 81 ? 'B' : o >= 77 ? 'C' : o >= 73 ? 'D' : 'E'; }
   function finish() {
     const st = teamStats();
+    const totalVal = state.slots.reduce((a, s) => a + s.player.value, 0);
+    $('#rSpent').textContent = state.budget != null ? `Spent ${fmt(state.spent)} of ${fmt(state.budget)}` : `Squad value ${fmt(totalVal)}`;
     $('#rOvr').textContent = st.ovr; $('#rChem').textContent = st.chem; $('#rGrade').textContent = grade(st.ovr);
     const wrap = $('#resultSlots'); wrap.innerHTML = '';
     state.slots.forEach(s => {
@@ -311,7 +341,7 @@
       d.onclick = () => openCard(p, s.pos);
       wrap.appendChild(d);
     });
-    const key = 'best-' + state.mode;
+    const key = 'best-' + state.mode + (state.budget != null ? '-b' + state.budget : '');
     const prev = store[key];
     let msg;
     if (!prev || st.ovr > prev.ovr) { store[key] = { ovr: st.ovr, chem: st.chem, date: new Date().toISOString().slice(0, 10) }; save(); msg = prev ? `🏆 New best in ${SAT.modes[state.mode].title}! (was ${prev.ovr})` : `First XI in ${SAT.modes[state.mode].title} saved as your best.`; }
@@ -321,8 +351,8 @@
   }
   function copyXI() {
     const st = teamStats();
-    const lines = state.slots.map(s => `${s.pos.padEnd(3)} ${s.player.name} (${s.player.club}${s.player.season ? ' ' + s.player.season : ''}) ${Ratings.effective(s.player, s.pos)}`);
-    const txt = `Spin-a-Team · ${SAT.modes[state.mode].title} · ${state.formation}\nOVR ${st.ovr} · CHEM ${st.chem} · Grade ${grade(st.ovr)}\n` + lines.join('\n');
+    const lines = state.slots.map(s => `${s.pos.padEnd(3)} ${s.player.name} (${s.player.club}${s.player.season ? ' ' + s.player.season : ''}) ${Ratings.effective(s.player, s.pos)} · ${fmt(s.player.value)}`);
+    const txt = `Spin-a-Team · ${SAT.modes[state.mode].title} · ${state.formation}${state.budget != null ? ' · Budget ' + fmt(state.budget) + ' (spent ' + fmt(state.spent) + ')' : ''}\nOVR ${st.ovr} · CHEM ${st.chem} · Grade ${grade(st.ovr)}\n` + lines.join('\n');
     (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject()).then(() => toast('Copied!'), () => { prompt('Copy your XI', txt); });
   }
 

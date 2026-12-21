@@ -26,6 +26,11 @@ Dortmund 12/13 · Leverkusen 23/24 · Atlético 13/14 · Napoli 86/87 · Porto 0
 - Rules: no repeat clubs, 2 re-spins, optional auto-pick. Team OVR, chemistry and grade at full time; best score saved per mode.
 - Tap any player for his card: outfield **PAC SHO PAS DRI DEF PHY**, goalkeepers **DIV HAN KIC REF SPD POS**.
 
+## Budget mode
+Pick a budget on the home screen (Off, €100m, €250m, €500m, €1bn or a custom amount). Each player shows his market value; you can't sign anyone you can't afford, and the game always keeps enough money back to fill your remaining slots. The result screen shows what you spent, and best scores are saved per mode and budget.
+
+**Prices are estimates on Transfermarkt's scale** — Transfermarkt blocks automated access, so its figures couldn't be pulled directly. Notable players have hand-set values; everyone else is priced from their rating and league (`data/values.js`). Classic prices are values at the start of that season in that era's money; Transfermarkt has no values before about 2004, so earlier seasons are estimated from the transfer fees of the time.
+
 ## Data & ratings
 - **Squads** (current modes) were collected in Dec 2026 from each club's Wikipedia page and cross-checked with FotMob, ESPN and summer-2026 transfer reports; players listed at two clubs were resolved from transfer news. Transfermarkt blocks automated access, so it couldn't be used directly.
 - **Ratings** are hand-set overall ratings reflecting 2025/26 and 2026/27 form; attributes are built from a position profile plus style tags (fast, finisher, playmaker, physical…). Classic players have every attribute set by hand for that specific season.

@@ -10,7 +10,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Spin-a-Team">
 <link rel="manifest" href="manifest.json">
-<link rel="apple-touch-icon" href="icon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -21,7 +21,7 @@
   <!-- HOME -->
   <section id="home" class="screen active">
     <header class="brand">
-      <div class="logo-shirt" id="logoShirt"></div>
+      <img class="logo-img" src="icon.svg" alt="" width="96" height="96">
       <h1>SPIN<span>·</span>A<span>·</span>TEAM</h1>
       <p class="tag">Spin a club. Pick a player. Build your XI.</p>
     </header>
@@ -29,6 +29,8 @@
     <div id="modeGrid" class="mode-grid"></div>
     <h2 class="label">Formation</h2>
     <div id="formationRow" class="chip-row"></div>
+    <h2 class="label">Budget</h2>
+    <div class="chip-row" id="budgetRow"></div>
     <h2 class="label">Rules</h2>
     <div class="chip-row" id="rulesRow">
       <button class="chip on" data-rule="noRepeat">No repeat clubs</button>
@@ -36,7 +38,7 @@
       <button class="chip" data-rule="autoPick">Auto-pick random player</button>
     </div>
     <button id="startBtn" class="big-btn">START DRAFT</button>
-    <p class="foot">Squads checked Dec 2026 against Wikipedia, FotMob, ESPN &amp; transfer reports. Ratings are estimates based on 2025/26 and 2026/27 form.</p>
+    <p class="foot">Squads checked Dec 2026 against Wikipedia, FotMob, ESPN &amp; transfer reports. Ratings are estimates based on 2025/26 and 2026/27 form. Prices are estimates on Transfermarkt's scale.</p>
   </section>
 
   <!-- DRAFT -->
@@ -45,7 +47,7 @@
       <button class="icon-btn" id="backBtn" aria-label="Back">‹</button>
       <div class="topbar-mid">
         <div id="modeTitle" class="mode-title"></div>
-        <div class="progress"><span id="pickCount">0</span>/11 · OVR <b id="teamOvr">–</b> · CHEM <b id="teamChem">–</b></div>
+        <div class="progress"><span id="pickCount">0</span>/11 · OVR <b id="teamOvr">–</b> · CHEM <b id="teamChem">–</b><span id="budgetHud"> · <b id="budgetLeft"></b> left</span></div>
       </div>
       <button class="icon-btn" id="resetBtn" aria-label="Restart">↺</button>
     </div>
@@ -106,6 +108,7 @@
       <div class="rs-item"><div class="rs-num" id="rChem">0</div><div class="rs-lab">Chemistry</div></div>
       <div class="rs-item"><div class="rs-num" id="rGrade">–</div><div class="rs-lab">Grade</div></div>
     </div>
+    <div class="spent" id="rSpent"></div>
     <div class="pitch-wrap"><div class="pitch small" id="resultPitch">
       <div class="pitch-lines"><div class="pl-half"></div><div class="pl-circle"></div><div class="pl-box top"></div><div class="pl-box bottom"></div></div>
       <div id="resultSlots"></div>
@@ -129,6 +132,7 @@
 <script src="data/ligue-1.js"></script>
 <script src="data/champions-league.js"></script>
 <script src="data/classic.js"></script>
+<script src="data/values.js"></script>
 <script src="js/app.js"></script>
 </body>
 </html>
