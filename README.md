@@ -1,1 +1,35 @@
-# Spin-A-Team
+# Spin-a-Team ⚽🎰
+
+Spin a random club, pick a player from its squad, place him in your XI — repeat until you have a full starting eleven.
+
+**Play:** open `index.html` (or the GitHub Pages URL). Add it to your iPhone home screen for an app-like experience.
+
+## Modes
+| Mode | Clubs | Players |
+|---|---|---|
+| Premier League 2026/27 | 20 | 478 |
+| LaLiga 2026/27 | 20 | 435 |
+| Serie A 2026/27 | 20 | 437 |
+| Bundesliga 2026/27 | 18 | 389 |
+| Ligue 1 2026/27 | 18 | 368 |
+| Champions League 2026/27 (all 36 league-phase clubs) | 36 | 827 |
+| Classic — 32 iconic teams | 32 | 567 |
+
+Classic teams: Arsenal 03/04 Invincibles · Chelsea 04/05 & 11/12 & 18/19 · Real Madrid 02/03 Galácticos & 16/17 three-peat ·
+Barcelona 08/09 & 14/15 trebles · Man City 11/12, 18/19, 22/23 treble · Man Utd 98/99 treble & 07/08 · Liverpool 04/05 & 18/19 ·
+Bayern 12/13 & 19/20 · Inter 09/10 · Milan 88/89 & 06/07 · Juventus 95/96 & 16/17 · PSG 19/20 & 24/25 · Ajax 94/95 ·
+Dortmund 12/13 · Leverkusen 23/24 · Atlético 13/14 · Napoli 86/87 · Porto 03/04 · Monaco 16/17 · Leicester 15/16.
+
+## How it plays
+- Choose a mode and formation (4-3-3, 4-4-2, 4-2-3-1, 3-5-2, 3-4-3, 4-1-2-1-2).
+- **SPIN** → a club lands → pick any player (or 🎲 Random) → tap a slot. Green slots = natural position, amber = same line, red = out of position (rating penalty).
+- Rules: no repeat clubs, 2 re-spins, optional auto-pick. Team OVR, chemistry and grade at full time; best score saved per mode.
+- Tap any player for his card: outfield **PAC SHO PAS DRI DEF PHY**, goalkeepers **DIV HAN KIC REF SPD POS**.
+
+## Data & ratings
+- **Squads** (current modes) were collected in Dec 2026 from each club's Wikipedia page and cross-checked with FotMob, ESPN and summer-2026 transfer reports; players listed at two clubs were resolved from transfer news. Transfermarkt blocks automated access, so it couldn't be used directly.
+- **Ratings** are hand-set overall ratings reflecting 2025/26 and 2026/27 form; attributes are built from a position profile plus style tags (fast, finisher, playmaker, physical…). Classic players have every attribute set by hand for that specific season.
+- **Kits**: home-shirt colours and patterns (no badges/sponsors). 2026/27 designs follow published kit descriptions where available, otherwise the club's traditional home design.
+
+## Updating
+Each mode lives in `data/*.js`. A player is one entry: `POS Name OVR [tags]`, e.g. `ST Erling Haaland 91 kh`, or with explicit attributes `ST Thierry Henry 94 96,93,86,92,40,79`.
