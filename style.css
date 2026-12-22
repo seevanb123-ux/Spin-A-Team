@@ -182,3 +182,7 @@ h1 span { color: var(--gold); margin: 0 2px; }
 .result-actions .ghost-btn { padding: 12px 12px; }
 
 .result-actions .big-btn { font-size: 20px; padding: 14px 8px; white-space: nowrap; }
+
+.mode-card.era { background: linear-gradient(135deg, #1d1530, #162238 70%); text-align: center; padding: 14px 8px; }
+.era-big { font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: 38px; line-height: 1; color: var(--gold); }
+.mode-grid { grid-template-columns: 1fr 1fr; }

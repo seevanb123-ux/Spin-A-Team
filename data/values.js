@@ -63,7 +63,16 @@ Victor Osimhen:70;Rafael Leão:60;Mason Greenwood:45;Aleksey Batrakov:40;Leroy S
 1994/95|Jari Litmanen:5;1994/95|Marc Overmars:6;1994/95|Patrick Kluivert:3;1994/95|Edgar Davids:4;1994/95|Clarence Seedorf:4;1994/95|Frank Rijkaard:2;1994/95|Edwin van der Sar:3;1994/95|Frank de Boer:5;
 1995/96|Alessandro Del Piero:15;1995/96|Gianluca Vialli:8;1995/96|Fabrizio Ravanelli:8;1995/96|Didier Deschamps:7;1995/96|Ciro Ferrara:6;
 2003/04|Deco:25;2003/04|Ricardo Carvalho:18;2003/04|Paulo Ferreira:10;2003/04|Maniche:12;2003/04|Vítor Baía:4;2003/04|Benni McCarthy:8;
-2006/07|Kaká:60;2006/07|Andrea Pirlo:30;2006/07|Alessandro Nesta:18;2006/07|Clarence Seedorf:18;2006/07|Filippo Inzaghi:5;2006/07|Paolo Maldini:3;2006/07|Gennaro Gattuso:15;2006/07|Ronaldo:8`;
+2006/07|Kaká:60;2006/07|Andrea Pirlo:30;2006/07|Alessandro Nesta:18;2006/07|Clarence Seedorf:18;2006/07|Filippo Inzaghi:5;2006/07|Paolo Maldini:3;2006/07|Gennaro Gattuso:15;2006/07|Ronaldo:8;
+1991/92|Michael Laudrup:8;1991/92|Hristo Stoichkov:8;1991/92|Ronald Koeman:6;1992/93|Abedi Pelé:6;1992/93|Marcel Desailly:5;1992/93|Rudi Völler:3;1993/94|Paolo Maldini:9;1993/94|Franco Baresi:5;1993/94|Dejan Savićević:9;1993/94|Jean-Pierre Papin:8;1993/94|Marcel Desailly:8;
+1994/95|Alan Shearer:9;1994/95|Chris Sutton:7;1995/96|Les Ferdinand:9;1995/96|David Ginola:8;1995/96|Faustino Asprilla:10;1996/97|Matthias Sammer:10;1996/97|Andreas Möller:9;1996/97|Stéphane Chapuisat:7;
+1997/98|Dennis Bergkamp:12;1997/98|Marc Overmars:10;1997/98|Patrick Vieira:9;1997/98|Nicolas Anelka:6;1997/98|Roberto Carlos:15;1997/98|Raúl:18;1997/98|Clarence Seedorf:15;1997/98|Fernando Redondo:12;1997/98|Predrag Mijatović:14;1997/98|Davor Šuker:12;
+1998/99|Gianluigi Buffon:15;1998/99|Fabio Cannavaro:15;1998/99|Lilian Thuram:15;1998/99|Hernán Crespo:20;1998/99|Juan Sebastián Verón:15;1999/00|Alessandro Nesta:30;1999/00|Pavel Nedvěd:25;1999/00|Juan Sebastián Verón:35;1999/00|Marcelo Salas:20;
+2000/01|Oliver Kahn:15;2000/01|Stefan Effenberg:8;2000/01|Giovane Élber:12;2000/01|Bixente Lizarazu:10;2002/03|Andriy Shevchenko:50;2002/03|Alessandro Nesta:35;2002/03|Andrea Pirlo:20;2002/03|Rui Costa:20;2002/03|Paolo Maldini:15;
+2003/04|Pablo Aimar:25;2003/04|Vicente:25;2003/04|Roberto Ayala:15;2005/06|Ronaldinho:80;2005/06|Samuel Eto'o:50;2005/06|Lionel Messi:30;2005/06|Deco:30;2008/09|Fernando Torres:60;2008/09|Steven Gerrard:45;2008/09|Xabi Alonso:25;2008/09|Javier Mascherano:22;2008/09|Pepe Reina:20;
+2009/10|Frank Lampard:30;2009/10|Didier Drogba:25;2009/10|John Terry:25;2009/10|Ashley Cole:22;2009/10|Michael Essien:30;2020/21|Kevin De Bruyne:120;2020/21|Raheem Sterling:110;2020/21|Rúben Dias:50;2020/21|Phil Foden:70;2020/21|N'Golo Kanté:60;2020/21|Mason Mount:60;2020/21|Kai Havertz:70;2020/21|Timo Werner:70;
+2021/22|Vinícius Júnior:100;2021/22|Karim Benzema:30;2021/22|Thibaut Courtois:60;2021/22|Federico Valverde:60;2021/22|Luka Modrić:10;2022/23|Victor Osimhen:100;2022/23|Khvicha Kvaratskhelia:35;2022/23|Kim Min-jae:20;2023/24|Bukayo Saka:120;2023/24|Martin Ødegaard:90;2023/24|Declan Rice:90;2023/24|William Saliba:80;2023/24|Lautaro Martínez:85;2023/24|Nicolò Barella:80;2023/24|Alessandro Bastoni:65;
+2023/24|Jude Bellingham:120;2023/24|Vinícius Júnior:150;2023/24|Rodrygo:100;2023/24|Toni Kroos:20;2024/25|Mohamed Salah:55;2024/25|Virgil van Dijk:30;2024/25|Ryan Gravenberch:35;2024/25|Lamine Yamal:120;2024/25|Pedri:80;2024/25|Raphinha:60;2024/25|Robert Lewandowski:15;2025/26|Bukayo Saka:140;2025/26|Declan Rice:120;2025/26|William Saliba:90;2025/26|Viktor Gyökeres:70;2025/26|Martín Zubimendi:60;2025/26|Eberechi Eze:60`;
 
   function parse(str) {
     const m = new Map();
@@ -84,7 +93,9 @@ Victor Osimhen:70;Rafael Leão:60;Mason Greenwood:45;Aleksey Batrakov:40;Leroy S
     '1986/87': 0.06, '1988/89': 0.07, '1994/95': 0.12, '1995/96': 0.15, '1998/99': 0.25, '2002/03': 0.4, '2003/04': 0.4,
     '2004/05': 0.45, '2006/07': 0.55, '2007/08': 0.6, '2008/09': 0.65, '2009/10': 0.65, '2011/12': 0.7, '2012/13': 0.72,
     '2013/14': 0.75, '2014/15': 0.8, '2015/16': 0.85, '2016/17': 0.95, '2018/19': 1.25, '2019/20': 1.3,
-    '2022/23': 1.25, '2023/24': 1.25, '2024/25': 1.3
+    '2022/23': 1.25, '2023/24': 1.25, '2024/25': 1.3,
+    '1991/92': 0.1, '1992/93': 0.1, '1993/94': 0.11, '1996/97': 0.18, '1997/98': 0.2, '1999/00': 0.3, '2000/01': 0.35,
+    '2005/06': 0.5, '2020/21': 1.25, '2021/22': 1.25, '2025/26': 1.35
   };
   // clubs whose market price at the start of the season was far below their level that year
   const TEAM_MULT = { 'Leicester City|2015/16': 0.15, 'Monaco|2016/17': 0.6, 'Bayer Leverkusen|2023/24': 0.8 };
