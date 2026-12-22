@@ -186,3 +186,10 @@ h1 span { color: var(--gold); margin: 0 2px; }
 .mode-card.era { background: linear-gradient(135deg, #1d1530, #162238 70%); text-align: center; padding: 14px 8px; }
 .era-big { font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: 38px; line-height: 1; color: var(--gold); }
 .mode-grid { grid-template-columns: 1fr 1fr; }
+
+.spells { margin-top: 12px; border-top: 1px solid var(--line); padding-top: 10px; }
+.spells-h { font-size: 11.5px; color: var(--muted); margin-bottom: 6px; }
+.spell { display: flex; align-items: center; gap: 8px; font-size: 13px; padding: 3px 0; }
+.spell span:first-child { flex: 1; }
+.pos-mini { color: var(--muted); font-weight: 700; font-size: 11.5px; }
+.spell .sq-ovr { min-width: 30px; font-size: 12.5px; padding: 2px 0; }

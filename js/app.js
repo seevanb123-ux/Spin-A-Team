@@ -351,9 +351,20 @@
       <div class="card-club">${p.club || p.team}${p.season ? ' · ' + p.season : ''}</div>
       <div class="card-val">Market value ${fmt(p.value)}${p.season ? ' (start of season)' : ''}</div>
       ${eff != null && eff !== p.ovr ? `<div class="card-eff">Playing ${slotPos}: <b>${eff}</b></div>` : ''}
-      <div class="attrs">${bars}</div>`;
+      <div class="attrs">${bars}</div>${otherSpells(p)}`;
     $('#playerModal').classList.add('open');
     $('#playerCard .card-close').onclick = closeCard;
+  }
+  function otherSpells(p) {
+    if (!p.season || !state.mode) return '';
+    const me = p.club || p.team, list = [];
+    SAT.modes[state.mode].teams.forEach(t => {
+      if (t.name === me && t.season === p.season) return;
+      const q = t.players.find(x => x.name === p.name);
+      if (q) list.push(`<div class="spell"><span>${t.name} ${t.season}</span><span class="pos-mini">${q.pos}</span><b class="sq-ovr ${ovrClass(q.ovr)}">${q.ovr}</b></div>`);
+    });
+    if (!list.length) return '';
+    return `<div class="spells"><div class="spells-h">${SAT.modes[state.mode].era ? 'Other spells this era' : 'Other spells'} — each rated for that club &amp; season</div>${list.join('')}</div>`;
   }
   function closeCard() { $('#playerModal').classList.remove('open'); }
   $('#playerModal').addEventListener('click', e => { if (e.target.id === 'playerModal') closeCard(); });
