@@ -9,7 +9,21 @@
     '4-2-3-1': [['GK', 50, 90], ['LB', 14, 70], ['CB', 37, 75], ['CB', 63, 75], ['RB', 86, 70], ['DM', 36, 57], ['DM', 64, 57], ['LW', 16, 33], ['AM', 50, 37], ['RW', 84, 33], ['ST', 50, 15]],
     '3-5-2': [['GK', 50, 90], ['CB', 25, 74], ['CB', 50, 77], ['CB', 75, 74], ['LWB', 10, 48], ['CM', 31, 52], ['DM', 50, 59], ['CM', 69, 52], ['RWB', 90, 48], ['ST', 36, 19], ['ST', 64, 19]],
     '3-4-3': [['GK', 50, 90], ['CB', 25, 74], ['CB', 50, 77], ['CB', 75, 74], ['LM', 11, 48], ['CM', 37, 54], ['CM', 63, 54], ['RM', 89, 48], ['LW', 18, 24], ['ST', 50, 17], ['RW', 82, 24]],
-    '4-1-2-1-2': [['GK', 50, 90], ['LB', 14, 70], ['CB', 37, 75], ['CB', 63, 75], ['RB', 86, 70], ['DM', 50, 60], ['CM', 26, 48], ['CM', 74, 48], ['AM', 50, 35], ['ST', 36, 17], ['ST', 64, 17]]
+    '4-1-2-1-2': [['GK', 50, 90], ['LB', 14, 70], ['CB', 37, 75], ['CB', 63, 75], ['RB', 86, 70], ['DM', 50, 60], ['CM', 26, 48], ['CM', 74, 48], ['AM', 50, 35], ['ST', 36, 17], ['ST', 64, 17]],
+    '4-3-3 F9': [['GK', 50, 90], ['LB', 14, 70], ['CB', 37, 75], ['CB', 63, 75], ['RB', 86, 70], ['CM', 27, 51], ['DM', 50, 57], ['CM', 73, 51], ['LW', 17, 25], ['CF', 50, 24], ['RW', 83, 25]],
+    '4-1-4-1': [['GK', 50, 90], ['LB', 14, 70], ['CB', 37, 75], ['CB', 63, 75], ['RB', 86, 70], ['DM', 50, 61], ['LM', 13, 44], ['CM', 37, 47], ['CM', 63, 47], ['RM', 87, 44], ['ST', 50, 17]],
+    '4-4-1-1': [['GK', 50, 90], ['LB', 14, 70], ['CB', 37, 75], ['CB', 63, 75], ['RB', 86, 70], ['LM', 13, 48], ['CM', 37, 54], ['CM', 63, 54], ['RM', 87, 48], ['CF', 50, 33], ['ST', 50, 15]],
+    '4-5-1': [['GK', 50, 90], ['LB', 14, 70], ['CB', 37, 75], ['CB', 63, 75], ['RB', 86, 70], ['LM', 12, 45], ['CM', 30, 51], ['DM', 50, 58], ['CM', 70, 51], ['RM', 88, 45], ['ST', 50, 17]],
+    '4-3-2-1': [['GK', 50, 90], ['LB', 14, 70], ['CB', 37, 75], ['CB', 63, 75], ['RB', 86, 70], ['CM', 27, 55], ['DM', 50, 60], ['CM', 73, 55], ['AM', 32, 34], ['AM', 68, 34], ['ST', 50, 15]],
+    '4-2-2-2': [['GK', 50, 90], ['LB', 14, 70], ['CB', 37, 75], ['CB', 63, 75], ['RB', 86, 70], ['DM', 36, 58], ['DM', 64, 58], ['AM', 18, 37], ['AM', 82, 37], ['ST', 36, 17], ['ST', 64, 17]],
+    '4-3-1-2': [['GK', 50, 90], ['LB', 14, 70], ['CB', 37, 75], ['CB', 63, 75], ['RB', 86, 70], ['CM', 27, 55], ['DM', 50, 60], ['CM', 73, 55], ['AM', 50, 36], ['ST', 36, 17], ['ST', 64, 17]],
+    '4-2-4': [['GK', 50, 90], ['LB', 14, 70], ['CB', 37, 75], ['CB', 63, 75], ['RB', 86, 70], ['CM', 36, 53], ['CM', 64, 53], ['LW', 12, 27], ['ST', 38, 17], ['ST', 62, 17], ['RW', 88, 27]],
+    '3-4-2-1': [['GK', 50, 90], ['CB', 25, 74], ['CB', 50, 77], ['CB', 75, 74], ['LWB', 10, 50], ['CM', 37, 56], ['CM', 63, 56], ['RWB', 90, 50], ['AM', 32, 33], ['AM', 68, 33], ['ST', 50, 15]],
+    '3-4-1-2': [['GK', 50, 90], ['CB', 25, 74], ['CB', 50, 77], ['CB', 75, 74], ['LWB', 10, 50], ['CM', 37, 56], ['CM', 63, 56], ['RWB', 90, 50], ['AM', 50, 35], ['ST', 36, 17], ['ST', 64, 17]],
+    '3-1-4-2': [['GK', 50, 90], ['CB', 25, 74], ['CB', 50, 77], ['CB', 75, 74], ['DM', 50, 61], ['LM', 12, 45], ['CM', 37, 47], ['CM', 63, 47], ['RM', 88, 45], ['ST', 36, 18], ['ST', 64, 18]],
+    '5-3-2': [['GK', 50, 91], ['LWB', 10, 61], ['CB', 29, 72], ['CB', 50, 74], ['CB', 71, 72], ['RWB', 90, 61], ['CM', 27, 49], ['DM', 50, 55], ['CM', 73, 49], ['ST', 36, 18], ['ST', 64, 18]],
+    '5-4-1': [['GK', 50, 91], ['LWB', 10, 61], ['CB', 29, 72], ['CB', 50, 74], ['CB', 71, 72], ['RWB', 90, 61], ['LM', 14, 43], ['CM', 38, 48], ['CM', 62, 48], ['RM', 86, 43], ['ST', 50, 17]],
+    '5-2-3': [['GK', 50, 91], ['LWB', 10, 61], ['CB', 29, 72], ['CB', 50, 74], ['CB', 71, 72], ['RWB', 90, 61], ['CM', 36, 51], ['CM', 64, 51], ['LW', 18, 26], ['ST', 50, 17], ['RW', 82, 26]]
   };
 
   const state = {
@@ -20,7 +34,8 @@
   let store = {};
   try { store = JSON.parse(localStorage.getItem('sat-store') || '{}'); } catch (e) { store = {}; }
   const save = () => { try { localStorage.setItem('sat-store', JSON.stringify(store)); } catch (e) { } };
-  if (store.formation && FORMATIONS[store.formation]) state.formation = store.formation;
+  if (store.formation && (FORMATIONS[store.formation] || store.formation === 'Random')) state.formation = store.formation;
+  if (!Array.isArray(store.history)) store.history = [];
   if (store.budget !== undefined) state.budget = store.budget;
   const fmt = v => SAT.formatValue(v);
   const BUDGETS = [null, 100, 250, 500, 1000];
@@ -44,7 +59,7 @@
     SAT.order.forEach(key => {
       const m = SAT.modes[key];
       const teams = m.teams;
-      const card = el('button', 'mode-card' + (key === 'classic' ? ' classic' : ''));
+      const card = el('button', 'mode-card' + (key === 'classic' ? ' classic' : '') + (key === state.mode ? ' sel' : ''));
       card.dataset.key = key;
       const preview = [0, 1, 2].map(i => teams[(i * 7 + 3) % teams.length]).map(t => `<span>${Shirt.svg(t.kit, 34)}</span>`).join('');
       card.innerHTML = `<div class="mc-shirts">${preview}</div><div class="mc-title">${m.title}</div><div class="mc-sub">${m.sub} · ${teams.length} teams</div>`;
@@ -52,8 +67,8 @@
       grid.appendChild(card);
     });
     const fr = $('#formationRow'); fr.innerHTML = '';
-    Object.keys(FORMATIONS).forEach(f => {
-      const b = el('button', 'chip' + (f === state.formation ? ' on' : ''), f);
+    ['Random'].concat(Object.keys(FORMATIONS)).forEach(f => {
+      const b = el('button', 'chip' + (f === state.formation ? ' on' : '') + (f === 'Random' ? ' rand' : ''), f === 'Random' ? '🎲 Random' : f);
       b.onclick = () => { state.formation = f; store.formation = f; save(); fr.querySelectorAll('.chip').forEach(c => c.classList.toggle('on', c === b)); };
       fr.appendChild(b);
     });
@@ -80,11 +95,14 @@
   function startDraft() {
     if (!state.mode) { toast('Pick a mode first'); return; }
     const m = SAT.modes[state.mode];
-    state.slots = FORMATIONS[state.formation].map(([pos, x, y], i) => ({ i, pos, x, y, player: null }));
+    const keys = Object.keys(FORMATIONS);
+    state.activeFormation = state.formation === 'Random' ? keys[Math.floor(Math.random() * keys.length)] : state.formation;
+    if (state.formation === 'Random') toast('🎲 Formation: ' + state.activeFormation);
+    state.slots = FORMATIONS[state.activeFormation].map(([pos, x, y], i) => ({ i, pos, x, y, player: null }));
     state.pool = m.teams.slice();
     state.current = null; state.selected = null; state.usedNames = new Set();
     state.respins = state.rules.respins ? 2 : 0; state.spent = 0;
-    $('#modeTitle').textContent = m.title;
+    $('#modeTitle').textContent = m.title + ' · ' + state.activeFormation;
     buildReel(null);
     renderSlots(); updateHud();
     $('#spinBtn').disabled = false; $('#spinBtn').textContent = 'SPIN';
@@ -341,6 +359,15 @@
       d.onclick = () => openCard(p, s.pos);
       wrap.appendChild(d);
     });
+    store.history.unshift({
+      id: Date.now(), mode: state.mode, formation: state.activeFormation, random: state.formation === 'Random',
+      budget: state.budget, spent: state.budget != null ? Math.round(state.spent * 100) / 100 : null,
+      value: Math.round(totalVal * 100) / 100, ovr: st.ovr, chem: st.chem, grade: grade(st.ovr), date: new Date().toISOString(),
+      xi: state.slots.map(s => ({ slot: s.pos, x: s.x, y: s.y, pos: s.player.pos, name: s.player.name, club: s.player.club, season: s.player.season || null,
+        ovr: s.player.ovr, eff: Ratings.effective(s.player, s.pos), value: s.player.value, kit: s.player.kit }))
+    });
+    if (store.history.length > 400) store.history.length = 400;
+    save();
     const key = 'best-' + state.mode + (state.budget != null ? '-b' + state.budget : '');
     const prev = store[key];
     let msg;
@@ -352,18 +379,85 @@
   function copyXI() {
     const st = teamStats();
     const lines = state.slots.map(s => `${s.pos.padEnd(3)} ${s.player.name} (${s.player.club}${s.player.season ? ' ' + s.player.season : ''}) ${Ratings.effective(s.player, s.pos)} · ${fmt(s.player.value)}`);
-    const txt = `Spin-a-Team · ${SAT.modes[state.mode].title} · ${state.formation}${state.budget != null ? ' · Budget ' + fmt(state.budget) + ' (spent ' + fmt(state.spent) + ')' : ''}\nOVR ${st.ovr} · CHEM ${st.chem} · Grade ${grade(st.ovr)}\n` + lines.join('\n');
+    const txt = `Spin-a-Team · ${SAT.modes[state.mode].title} · ${state.activeFormation}${state.budget != null ? ' · Budget ' + fmt(state.budget) + ' (spent ' + fmt(state.spent) + ')' : ''}\nOVR ${st.ovr} · CHEM ${st.chem} · Grade ${grade(st.ovr)}\n` + lines.join('\n');
     (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject()).then(() => toast('Copied!'), () => { prompt('Copy your XI', txt); });
   }
 
+  // ---------- HISTORY ----------
+  let histMode = 'all', openId = null;
+  function showTab(t) {
+    document.querySelectorAll('.tabbar button').forEach(b => b.classList.toggle('on', b.dataset.tab === t));
+    if (t === 'history') { renderHistory(); show('history'); } else { buildHome(); show('home'); }
+  }
+  function renderHistory() {
+    const h = store.history || [];
+    const fr = $('#histFilters'); fr.innerHTML = '';
+    const counts = {}; h.forEach(d => counts[d.mode] = (counts[d.mode] || 0) + 1);
+    [['all', 'All', h.length]].concat(SAT.order.map(k => [k, SAT.modes[k].title.replace(' 26/27', ''), counts[k] || 0])).forEach(([k, lab, n]) => {
+      const b = el('button', 'chip small' + (histMode === k ? ' on' : ''), `${lab} <span class="cnt">${n}</span>`);
+      b.onclick = () => { histMode = k; renderHistory(); };
+      fr.appendChild(b);
+    });
+    const list = $('#histList'); list.innerHTML = '';
+    const items = h.filter(d => histMode === 'all' || d.mode === histMode);
+    // summary
+    const sum = $('#histSummary');
+    if (items.length) {
+      const best = items.reduce((a, d) => d.ovr > a.ovr ? d : a, items[0]);
+      const avg = Math.round(items.reduce((a, d) => a + d.ovr, 0) / items.length * 10) / 10;
+      sum.innerHTML = `<div><b>${items.length}</b><span>Drafts</span></div><div><b>${best.ovr}</b><span>Best OVR</span></div><div><b>${avg}</b><span>Avg OVR</span></div>`;
+    } else sum.innerHTML = '';
+    if (!items.length) { list.appendChild(el('div', 'sq-empty', 'No drafts yet in this mode. Finish a draft and it will appear here.')); return; }
+    let lastMode = null;
+    items.forEach(d => {
+      const m = SAT.modes[d.mode];
+      if (histMode === 'all' && d.mode !== lastMode) { list.appendChild(el('div', 'sq-group', m ? m.title : d.mode)); lastMode = d.mode; }
+      const dt = new Date(d.date);
+      const card = el('div', 'hist-card' + (openId === d.id ? ' open' : ''));
+      const shirts = d.xi.slice().sort((a, b) => b.eff - a.eff).slice(0, 4).map(p => Shirt.svg(p.kit, 26)).join('');
+      card.innerHTML = `<div class="hc-head">
+          <div class="hc-grade g-${d.grade}">${d.grade}</div>
+          <div class="hc-main"><div class="hc-title">${d.ovr} OVR · ${d.chem} CHEM</div>
+            <div class="hc-sub">${d.formation}${d.random ? ' 🎲' : ''} · ${d.budget != null ? 'Budget ' + fmt(d.budget) + ' (spent ' + fmt(d.spent) + ')' : 'Value ' + fmt(d.value)} · ${dt.toLocaleDateString('en-GB', { day: 'numeric', month: 'short' })} ${dt.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' })}</div></div>
+          <div class="hc-shirts">${shirts}</div>
+        </div>`;
+      if (openId === d.id) {
+        const pitch = el('div', 'pitch small hist-pitch');
+        pitch.innerHTML = '<div class="pitch-lines"><div class="pl-half"></div><div class="pl-circle"></div><div class="pl-box top"></div><div class="pl-box bottom"></div></div>';
+        d.xi.forEach(p => {
+          const sl = el('div', 'slot filled fit-' + Ratings.fit(p.pos, p.slot).fit);
+          sl.style.left = p.x + '%'; sl.style.top = p.y + '%';
+          sl.innerHTML = `<div class="slot-shirt">${Shirt.svg(p.kit, 32)}<b class="slot-ovr ${ovrClass(p.eff)}">${p.eff}</b></div><div class="slot-name">${shortName(p.name)}</div>`;
+          pitch.appendChild(sl);
+        });
+        const rows = d.xi.map(p => `<div class="hl-row"><span class="pos-badge pos-${p.pos === 'GK' ? 'GK' : Ratings.LINE[p.pos] === 1 ? 'DEF' : Ratings.LINE[p.pos] === 2 ? 'MID' : 'ATT'}">${p.slot}</span><span class="hl-name">${p.name}<small>${p.club}${p.season ? ' ' + p.season : ''} · ${fmt(p.value)}</small></span><b class="sq-ovr ${ovrClass(p.eff)}">${p.eff}</b></div>`).join('');
+        const body = el('div', 'hc-body');
+        body.appendChild(pitch);
+        body.appendChild(el('div', 'hl-list', rows));
+        const del = el('button', 'ghost-btn small hc-del', 'Delete this draft');
+        del.onclick = e => { e.stopPropagation(); if (confirm('Delete this draft from your history?')) { store.history = store.history.filter(x => x.id !== d.id); save(); renderHistory(); } };
+        body.appendChild(del);
+        card.appendChild(body);
+      }
+      card.querySelector('.hc-head').onclick = () => { openId = openId === d.id ? null : d.id; renderHistory(); };
+      list.appendChild(card);
+    });
+  }
+
   // ---------- wiring ----------
+  document.querySelectorAll('.tabbar button').forEach(b => b.onclick = () => showTab(b.dataset.tab));
+  $('#clearHist').onclick = () => {
+    const lab = histMode === 'all' ? 'ALL modes' : SAT.modes[histMode].title;
+    if (confirm('Clear draft history for ' + lab + '?')) { store.history = histMode === 'all' ? [] : store.history.filter(d => d.mode !== histMode); save(); renderHistory(); }
+  };
   $('#startBtn').onclick = startDraft;
   $('#spinBtn').onclick = () => spin(false);
   $('#respinBtn').onclick = () => { if (state.respins > 0 && state.current && !state.spinning) { state.respins--; spin(true); } };
   $('#backBtn').onclick = () => { if (confirm('Leave this draft?')) { closeSheet(); hidePlaceBar(); show('home'); } };
   $('#resetBtn').onclick = () => { if (confirm('Restart this draft?')) { closeSheet(); hidePlaceBar(); startDraft(); } };
   $('#againBtn').onclick = startDraft;
-  $('#resultBack').onclick = () => show('home');
+  $('#resultBack').onclick = () => showTab('home');
+  $('#viewHistBtn').onclick = () => { histMode = state.mode; openId = store.history[0] && store.history[0].id; showTab('history'); };
   $('#copyBtn').onclick = copyXI;
   $('#reel').addEventListener('click', () => { if (state.current && !state.spinning) openSheet(); });
   $('#squadSheet').addEventListener('click', e => { if (e.target.id === 'squadSheet') closeSheet(); });

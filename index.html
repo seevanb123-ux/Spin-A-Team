@@ -20,6 +20,7 @@
 <div id="app">
   <!-- HOME -->
   <section id="home" class="screen active">
+    <nav class="tabbar"><button data-tab="home" class="on">⚽ Play</button><button data-tab="history">📜 History</button></nav>
     <header class="brand">
       <img class="logo-img" src="icon.svg" alt="" width="96" height="96">
       <h1>SPIN<span>·</span>A<span>·</span>TEAM</h1>
@@ -39,6 +40,16 @@
     </div>
     <button id="startBtn" class="big-btn">START DRAFT</button>
     <p class="foot">Squads checked Dec 2026 against Wikipedia, FotMob, ESPN &amp; transfer reports. Ratings are estimates based on 2025/26 and 2026/27 form. Prices are estimates on Transfermarkt's scale.</p>
+  </section>
+
+  <!-- HISTORY -->
+  <section id="history" class="screen">
+    <nav class="tabbar"><button data-tab="home" class="on">⚽ Play</button><button data-tab="history">📜 History</button></nav>
+    <h2 class="label">Draft history</h2>
+    <div class="filter-row wrap" id="histFilters"></div>
+    <div class="hist-summary" id="histSummary"></div>
+    <div id="histList"></div>
+    <button class="ghost-btn small clear-hist" id="clearHist">Clear history for this filter</button>
   </section>
 
   <!-- DRAFT -->
@@ -115,7 +126,8 @@
     </div></div>
     <div class="result-actions">
       <button class="big-btn" id="againBtn">PLAY AGAIN</button>
-      <button class="ghost-btn" id="copyBtn">Copy my XI</button>
+      <button class="ghost-btn" id="copyBtn">Copy XI</button>
+      <button class="ghost-btn" id="viewHistBtn">History</button>
     </div>
     <div class="best" id="bestBox"></div>
   </section>
