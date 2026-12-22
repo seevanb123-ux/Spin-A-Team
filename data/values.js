@@ -36,6 +36,7 @@ Amine Gouiri:30;Angel Gomes:30;Igor Paixão:30;Nayef Aguerd:15;Pierre-Emile Høj
 Victor Osimhen:70;Rafael Leão:60;Mason Greenwood:45;Aleksey Batrakov:40;Leroy Sané:15;Gabriel Sara:25;Wilfried Singo:20;İlkay Gündoğan:3;Gonçalo Inácio:45;Luis Suárez:30;Maximiliano Araújo:30;Diogo Costa:40;Samu Aghehowa:50;Victor Froholdt:40;Alan Varela:35;Gabri Veiga:25;Borja Sainz:25;Jakub Kiwior:20;Milan Škriniar:15;Fenerbahçe|Ederson:15;N'Golo Kanté:6;Nathan Aké:12;Mattéo Guendouzi:20;Marco Asensio:12;Romelu Lukaku:6;Carlos Forbs:25;Joel Ordóñez:25;Pedrinho:15;Valeriy Bondar:15;Anis Hadj Moussa:25;Givairo Read:25;Sem Steijn:18;Jerdy Schouten:20;Guus Til:12;Ricardo Pepi:18;Paul Wanner:20;Sergiño Dest:12;Ivan Perišić:2;Jens Petter Hauge:6;Sondre Brunstad Fet:6;Nikita Haikin:3;Patrick Berg:4;Yann Sommer:1`;
 
   const CLASSIC = `
+1997/98|Ronaldo:28;1996/97|Thierry Henry:3;1996/97|David Trezeguet:1.5;1990/91|Diego Maradona:12;2002/03|Zlatan Ibrahimović:8;2001/02|Robin van Persie:1.5;2018/19|Frenkie de Jong:60;2018/19|Matthijs de Ligt:50;2020/21|Erling Haaland:100;2020/21|Jude Bellingham:35;2020/21|Jamal Musiala:10;2020/21|Cristiano Ronaldo:60;2021/22|Zlatan Ibrahimović:4;2021/22|Olivier Giroud:5;2020/21|Burak Yılmaz:3;2020/21|José Fonte:2;2020/21|Edinson Cavani:12;2024/25|Son Heung-min:40;2023/24|Luuk de Jong:3;2010/11|Alessandro Nesta:6;2004/05|Michael Essien:30;2008/09|Robinho:40;2019/20|Kai Havertz:90;2016/17|Dele Alli:50;2017/18|Alisson:40;2018/19|Nicolas Pépé:25;
 2003/04|Thierry Henry:60;2003/04|Patrick Vieira:40;2003/04|Robert Pires:30;2003/04|Dennis Bergkamp:8;2003/04|Sol Campbell:18;2003/04|Ashley Cole:20;2003/04|Freddie Ljungberg:22;2003/04|Jens Lehmann:6;2003/04|Kolo Touré:12;2003/04|Gilberto Silva:14;2003/04|José Antonio Reyes:20;
 2002/03|Zinedine Zidane:70;2002/03|Ronaldo:75;2002/03|Luís Figo:55;2002/03|Raúl:60;2002/03|Roberto Carlos:30;2002/03|Iker Casillas:25;2002/03|Claude Makélélé:18;2002/03|Guti:12;
 1998/99|David Beckham:30;1998/99|Roy Keane:18;1998/99|Jaap Stam:18;1998/99|Ryan Giggs:22;1998/99|Dwight Yorke:20;1998/99|Peter Schmeichel:6;1998/99|Paul Scholes:15;1998/99|Andy Cole:15;1998/99|Teddy Sheringham:5;1998/99|Ole Gunnar Solskjær:8;1998/99|Gary Neville:10;1998/99|Denis Irwin:4;
@@ -106,7 +107,8 @@ Victor Osimhen:70;Rafael Leão:60;Mason Greenwood:45;Aleksey Batrakov:40;Leroy S
     '2013/14': 0.75, '2014/15': 0.8, '2015/16': 0.85, '2016/17': 0.95, '2018/19': 1.25, '2019/20': 1.3,
     '2022/23': 1.25, '2023/24': 1.25, '2024/25': 1.3,
     '1991/92': 0.1, '1992/93': 0.1, '1993/94': 0.11, '1996/97': 0.18, '1997/98': 0.2, '1999/00': 0.3, '2000/01': 0.35,
-    '2005/06': 0.5, '2020/21': 1.25, '2021/22': 1.25, '2025/26': 1.35
+    '2005/06': 0.5, '2020/21': 1.25, '2021/22': 1.25, '2025/26': 1.35,
+    '1990/91': 0.08, '2001/02': 0.38, '2010/11': 0.68, '2017/18': 1.1
   };
   // clubs whose market price at the start of the season was far below their level that year
   const TEAM_MULT = { 'Leicester City|2015/16': 0.15, 'Monaco|2016/17': 0.6, 'Bayer Leverkusen|2023/24': 0.8 };
