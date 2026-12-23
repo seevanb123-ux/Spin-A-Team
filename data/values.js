@@ -36,6 +36,8 @@ Amine Gouiri:30;Angel Gomes:30;Igor Paixão:30;Nayef Aguerd:15;Pierre-Emile Høj
 Victor Osimhen:70;Rafael Leão:60;Mason Greenwood:45;Aleksey Batrakov:40;Leroy Sané:15;Gabriel Sara:25;Wilfried Singo:20;İlkay Gündoğan:3;Gonçalo Inácio:45;Luis Suárez:30;Maximiliano Araújo:30;Diogo Costa:40;Samu Aghehowa:50;Victor Froholdt:40;Alan Varela:35;Gabri Veiga:25;Borja Sainz:25;Jakub Kiwior:20;Milan Škriniar:15;Fenerbahçe|Ederson:15;N'Golo Kanté:6;Nathan Aké:12;Mattéo Guendouzi:20;Marco Asensio:12;Romelu Lukaku:6;Carlos Forbs:25;Joel Ordóñez:25;Pedrinho:15;Valeriy Bondar:15;Anis Hadj Moussa:25;Givairo Read:25;Sem Steijn:18;Jerdy Schouten:20;Guus Til:12;Ricardo Pepi:18;Paul Wanner:20;Sergiño Dest:12;Ivan Perišić:2;Jens Petter Hauge:6;Sondre Brunstad Fet:6;Nikita Haikin:3;Patrick Berg:4;Yann Sommer:1`;
 
   const CLASSIC = `
+2014|Manuel Neuer:30;2014|Philipp Lahm:35;2014|Toni Kroos:45;2014|Thomas Müller:60;2014|Mats Hummels:35;2014|Bastian Schweinsteiger:30;2014|Thiago Silva:50;2014|Javier Mascherano:25;2014|Mario Götze:50;2014|Ángel Di María:50;2014|Sergio Agüero:55;2010|Xavi:60;2010|Andrés Iniesta:60;2010|Iker Casillas:30;2010|David Villa:45;2010|Arjen Robben:40;2010|Wesley Sneijder:45;2010|Sergio Busquets:25;2006|Gianluigi Buffon:40;2006|Andrea Pirlo:18;2006|Francesco Totti:25;2006|Thierry Henry:50;2006|Ronaldinho:70;2018|Thibaut Courtois:60;2018|N'Golo Kanté:70;2018|Ivan Rakitić:45;2018|Raphaël Varane:60;2022|Antoine Griezmann:50;2022|Theo Hernández:60;2026|Emiliano Martínez:25;2026|Cristian Romero:60;
+2026|Lamine Yamal:200;2026|Pedri:140;2026|Pau Cubarsí:90;2026|Rodri:90;2026|Nico Williams:70;2026|Lionel Messi:15;2026|Julián Álvarez:100;2026|Enzo Fernández:80;2026|Alexis Mac Allister:90;2026|Aymeric Laporte:12;2022|Lionel Messi:50;2022|Kylian Mbappé:160;2022|Ángel Di María:12;2022|Olivier Giroud:4;2022|Luka Modrić:10;2022|Joško Gvardiol:75;2018|Kylian Mbappé:120;2018|Antoine Griezmann:100;2018|Paul Pogba:90;2018|Kevin De Bruyne:150;2018|Eden Hazard:110;2018|Harry Kane:150;2018|Luka Modrić:25;2018|Vincent Kompany:15;2014|Lionel Messi:120;2014|Neymar:80;2014|James Rodríguez:30;2014|Arjen Robben:40;2014|Miroslav Klose:2;2010|Diego Forlán:12;2010|Thomas Müller:5;2010|Mesut Özil:15;2006|Cristiano Ronaldo:40;2006|Zinedine Zidane:10;2006|Fabio Cannavaro:15;2002|Ronaldo:40;2002|Ronaldinho:30;2002|Rivaldo:30;1998|Ronaldo:40;1998|Zinedine Zidane:30;1998|Thierry Henry:6;1994|Ronaldo:3;1994|Roberto Baggio:20;1990|Lothar Matthäus:8;1986|Diego Maradona:15;1970|Pelé:3;1958|Pelé:0.2;
 1997/98|Ronaldo:28;1996/97|Thierry Henry:3;1996/97|David Trezeguet:1.5;1990/91|Diego Maradona:12;2002/03|Zlatan Ibrahimović:8;2001/02|Robin van Persie:1.5;2018/19|Frenkie de Jong:60;2018/19|Matthijs de Ligt:50;2020/21|Erling Haaland:100;2020/21|Jude Bellingham:35;2020/21|Jamal Musiala:10;2020/21|Cristiano Ronaldo:60;2021/22|Zlatan Ibrahimović:4;2021/22|Olivier Giroud:5;2020/21|Burak Yılmaz:3;2020/21|José Fonte:2;2020/21|Edinson Cavani:12;2024/25|Son Heung-min:40;2023/24|Luuk de Jong:3;2010/11|Alessandro Nesta:6;2004/05|Michael Essien:30;2008/09|Robinho:40;2019/20|Kai Havertz:90;2016/17|Dele Alli:50;2017/18|Alisson:40;2018/19|Nicolas Pépé:25;
 2003/04|Thierry Henry:60;2003/04|Patrick Vieira:40;2003/04|Robert Pires:30;2003/04|Dennis Bergkamp:8;2003/04|Sol Campbell:18;2003/04|Ashley Cole:20;2003/04|Freddie Ljungberg:22;2003/04|Jens Lehmann:6;2003/04|Kolo Touré:12;2003/04|Gilberto Silva:14;2003/04|José Antonio Reyes:20;
 2002/03|Zinedine Zidane:70;2002/03|Ronaldo:75;2002/03|Luís Figo:55;2002/03|Raúl:60;2002/03|Roberto Carlos:30;2002/03|Iker Casillas:25;2002/03|Claude Makélélé:18;2002/03|Guti:12;
@@ -113,6 +115,9 @@ Victor Osimhen:70;Rafael Leão:60;Mason Greenwood:45;Aleksey Batrakov:40;Leroy S
   // clubs whose market price at the start of the season was far below their level that year
   const TEAM_MULT = { 'Leicester City|2015/16': 0.15, 'Monaco|2016/17': 0.6, 'Bayer Leverkusen|2023/24': 0.8 };
 
+  // World Cup teams: value just before that tournament, in that era's money
+  const WC_ERA = y => ({ 2026: 1.35, 2022: 1.25, 2018: 1.1, 2014: 0.55, 2010: 0.45, 2006: 0.4, 2002: 0.4, 1998: 0.22, 1994: 0.12,
+    1990: 0.08, 1986: 0.06 })[y] || (y >= 1970 ? 0.045 : y >= 1958 ? 0.03 : 0.02);
   const base = ovr => 0.6 * Math.pow(1.24, ovr - 65);
   function round(v) {
     if (v >= 20) return Math.round(v);
@@ -125,7 +130,7 @@ Victor Osimhen:70;Rafael Leão:60;Mason Greenwood:45;Aleksey Batrakov:40;Leroy S
     if (team.season) {
       const k1 = team.season + '|' + p.name;
       if (cls.has(k1)) return cls.get(k1);
-      const m = (ERA[team.season] || 1) * (TEAM_MULT[team.name + '|' + team.season] || 1);
+      const m = (/^\d{4}$/.test(team.season) ? WC_ERA(+team.season) : (ERA[team.season] || 1)) * (TEAM_MULT[team.name + '|' + team.season] || 1);
       return round(base(p.ovr) * m);
     }
     const k = team.name + '|' + p.name;

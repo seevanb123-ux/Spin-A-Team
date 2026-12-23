@@ -15,6 +15,8 @@ Spin a random club, pick a player from its squad, place him in your XI — repea
 | Champions League 2026/27 (all 36 league-phase clubs) | 36 | 827 |
 | Classic — 58 iconic teams | 58 | 980 |
 | Eras drafts — 90s / 00s / 10s / 20s | 25 / 30 / 29 / 29 | big clubs only |
+| World Cup | 61 | every winner 1930–2026 + iconic non-winners |
+| World Cup Winners | 23 | every champion, 1930–2026 |
 
 Classic teams: Arsenal 03/04 Invincibles · Chelsea 04/05 & 11/12 & 18/19 · Real Madrid 02/03 Galácticos & 16/17 three-peat ·
 Barcelona 08/09 & 14/15 trebles · Man City 11/12, 18/19, 22/23 treble · Man Utd 98/99 treble & 07/08 · Liverpool 04/05 & 18/19 ·
@@ -24,6 +26,7 @@ Dortmund 12/13 · Leverkusen 23/24 · Atlético 13/14 · Napoli 86/87 · Porto 0
 ## How it plays
 - Choose a mode and one of 36 formations (from 4-3-3 to 5-2-1-2, W-M and the 2-3-5 Pyramid) — or 🎲 Random.
 - **Eras drafts** spin only teams from one decade (by the year the season started, so 1999/00 is the 90s), and only these clubs: Arsenal, Chelsea, Liverpool, Man City, Man United, Spurs · Real Madrid, Atlético, Barcelona · PSG, Lyon, Marseille, Monaco, Lille · Roma, Lazio, Milan, Inter, Napoli, Juventus · Bayern, Dortmund, Leverkusen · PSV, Feyenoord, Ajax. Extra Eras-only seasons are in `data/eras-more.js`; a player with several spells in one decade is rated separately for each.
+- **World Cup** modes use national teams rated for that tournament (`data/world-cup.js`). Prices are estimated values just before each tournament.
 - **History** tab keeps every finished draft, filterable by mode.
 - **SPIN** → a club lands → pick any player (or 🎲 Random) → tap a slot. Green slots = natural position, amber = same line, red = out of position (rating penalty).
 - Rules: no repeat clubs, 2 re-spins, optional auto-pick. Team OVR, chemistry and grade at full time; best score saved per mode.
