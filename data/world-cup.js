@@ -108,6 +108,5 @@
   ];
 
   [...winners, ...others].forEach(t => { t.players = t.players.filter(p => p.ovr >= 40); });
-  SAT.addMode('wc', { title: 'World Cup', sub: 'Winners & iconic teams', teams: [...winners, ...others].sort((a, b) => a.season - b.season || a.name.localeCompare(b.name)) });
-  SAT.addMode('wcwin', { title: 'World Cup Winners', sub: 'Every champion, 1930–2026', teams: winners.slice() });
+  SAT.addMode('wc', { title: 'World Cup', sub: 'Every winner 1930–2026 & iconic teams', teams: [...winners, ...others].sort((a, b) => a.season - b.season || a.name.localeCompare(b.name)) });
 })();

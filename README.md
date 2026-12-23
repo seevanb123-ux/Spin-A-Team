@@ -16,7 +16,6 @@ Spin a random club, pick a player from its squad, place him in your XI — repea
 | Classic — 58 iconic teams | 58 | 980 |
 | Eras drafts — 90s / 00s / 10s / 20s | 25 / 30 / 29 / 29 | big clubs only |
 | World Cup | 61 | every winner 1930–2026 + iconic non-winners |
-| World Cup Winners | 23 | every champion, 1930–2026 |
 
 Classic teams: Arsenal 03/04 Invincibles · Chelsea 04/05 & 11/12 & 18/19 · Real Madrid 02/03 Galácticos & 16/17 three-peat ·
 Barcelona 08/09 & 14/15 trebles · Man City 11/12, 18/19, 22/23 treble · Man Utd 98/99 treble & 07/08 · Liverpool 04/05 & 18/19 ·
